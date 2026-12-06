@@ -865,5 +865,3 @@ with tab5:
 
     st.markdown("#### Complete Digital Audit Ledger")
     st.dataframe(led_df, use_container_width=True, hide_index=True)
-pip install -r requirements.txt
-streamlit run app.py
