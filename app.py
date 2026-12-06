@@ -1,7 +1,3 @@
-streamlit>=1.38.0
-google-genai>=0.3.0
-pandas>=2.2.0
-plotly>=5.22.0
 import streamlit as st
 import sqlite3
 import pandas as pd
